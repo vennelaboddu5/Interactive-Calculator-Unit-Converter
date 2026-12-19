@@ -29,7 +29,7 @@ This is a Python-based command-line application that performs basic arithmetic o
 5. Run the following command:
 
 ```bash
-python calculator.py
+python calculator_Project
 ```
 
 ## Unit Conversion Examples
